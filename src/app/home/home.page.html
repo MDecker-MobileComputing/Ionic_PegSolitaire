@@ -10,8 +10,11 @@
 <ion-content [fullscreen]="true" class="ion-padding">
 
   <ion-grid>
+
     <ion-row *ngFor="let zeile of spielfeldArray, index as indexZeile">
+
       <ion-col *ngFor="let element of zeile, index as indexSpalte">
+
         <div [ngSwitch]="element">
 
           <span *ngSwitchCase="SfsEnum.KEIN_FELD"></span>
@@ -28,8 +31,11 @@
           <span *ngSwitchDefault>???</span>
 
         </div>
+
       </ion-col>
+
     </ion-row>
+
   </ion-grid>
 
   <ion-text>Spielsteine: {{anzahlSpielsteine}}</ion-text>
