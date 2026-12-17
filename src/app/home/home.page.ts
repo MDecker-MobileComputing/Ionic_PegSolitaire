@@ -210,20 +210,23 @@ export class HomePage {
    */
   public async onNeuesSpielButton() {
 
-    const jaButton = { text: "Ja",
+    const jaButton = {
+                       text: "Ja",
                        handler: () => { this.initialisiereSpielfeld(); }
                      };
 
-    const neinButton = { text: "Nein",
+    const neinButton = {
+                         text: "Nein",
                          role: "Cancel"
                        };
 
-    const alert = await this.alertController.create({
-      header: "Sicherheitsabfrage",
-      message: "Wollen Sie wirklich ein neues Spiel beginnen?",
-      backdropDismiss: false,
-      buttons: [ jaButton, neinButton ]
-    });
+    const alert =
+        await this.alertController.create({
+                          header         : "Sicherheitsabfrage",
+                          message        : "Wollen Sie wirklich ein neues Spiel beginnen?",
+                          backdropDismiss: false,
+                          buttons        : [ jaButton, neinButton ]
+                  });
     alert.present();
   }
 

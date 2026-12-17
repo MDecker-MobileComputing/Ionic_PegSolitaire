@@ -1,0 +1,20 @@
+{
+  "version": 3,
+  "sources": [
+    "src/app/app.component.ts",
+    "src/app/app.component.html",
+    "src/app/app-routing.module.ts",
+    "src/app/app.module.ts",
+    "src/main.ts"
+  ],
+  "sourcesContent": [
+    "import { Component } from '@angular/core';\n\n@Component({\n  selector: 'app-root',\n  templateUrl: 'app.component.html',\n  styleUrls: ['app.component.scss'],\n  standalone: false,\n})\nexport class AppComponent {\n  constructor() {}\n}\n",
+    "<ion-app>\n  <ion-router-outlet></ion-router-outlet>\n</ion-app>\n",
+    "import { NgModule } from '@angular/core';\nimport { PreloadAllModules, RouterModule, Routes } from '@angular/router';\n\nconst routes: Routes = [\n  {\n    path: 'home',\n    loadChildren: () => import('./home/home.module').then( m => m.HomePageModule)\n  },\n  {\n    path: '',\n    redirectTo: 'home',\n    pathMatch: 'full'\n  },\n];\n\n@NgModule({\n  imports: [\n    RouterModule.forRoot(routes, { preloadingStrategy: PreloadAllModules })\n  ],\n  exports: [RouterModule]\n})\nexport class AppRoutingModule { }\n",
+    "import { NgModule } from '@angular/core';\nimport { BrowserModule } from '@angular/platform-browser';\nimport { RouteReuseStrategy } from '@angular/router';\n\nimport { IonicModule, IonicRouteStrategy } from '@ionic/angular/lazy';\n\nimport { AppComponent } from './app.component';\nimport { AppRoutingModule } from './app-routing.module';\n\n@NgModule({\n  declarations: [AppComponent],\n  imports: [BrowserModule, IonicModule.forRoot(), AppRoutingModule],\n  providers: [\n    { provide: RouteReuseStrategy, useClass: IonicRouteStrategy },\n  ],\n  bootstrap: [AppComponent],\n})\nexport class AppModule {}\n",
+    "import { platformBrowserDynamic } from '@angular/platform-browser-dynamic';\n\nimport { AppModule } from './app/app.module';\n\nplatformBrowserDynamic().bootstrapModule(AppModule)\n  .catch(err => console.log(err));\n"
+  ],
+  "mappings": ";;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;;AAQM,IAAO,gBAAP,MAAO,cAAY;EACvB,cAAA;EAAe;;;mCADJ,eAAY;AAAA;8EAAZ,eAAY,WAAA,CAAA,CAAA,UAAA,CAAA,GAAA,YAAA,OAAA,OAAA,GAAA,MAAA,GAAA,UAAA,SAAA,sBAAA,IAAA,KAAA;AAAA,MAAA,KAAA,GAAA;ACRzB,IAAA,yBAAA,GAAA,SAAA;AACE,IAAA,oBAAA,GAAA,mBAAA;AACF,IAAA,uBAAA;;;ADMM,IAAO,eAAP;;sEAAO,cAAY,CAAA;UANxB;uBACW,YAAU,YAGR,OAAK,UAAA,sEAAA,QAAA,CAAA,mFAAA,EAAA,CAAA;;;;6EAEN,cAAY,EAAA,WAAA,gBAAA,UAAA,4BAAA,YAAA,EAAA,CAAA;AAAA,GAAA;;;AELzB,IAAM,SAAiB;EACrB;IACE,MAAM;IACN,cAAc,MAAM,OAAO,qBAAoB,EAAE,KAAM,OAAK,EAAE,cAAc;;EAE9E;IACE,MAAM;IACN,YAAY;IACZ,WAAW;;;AAUT,IAAO,oBAAP,MAAO,kBAAgB;;;mCAAhB,mBAAgB;AAAA;iFAAhB,kBAAgB,CAAA;qFAJzB,aAAa,QAAQ,QAAQ,EAAE,oBAAoB,kBAAiB,CAAE,GAE9D,YAAY,EAAA,CAAA;AAElB,IAAO,mBAAP;;sEAAO,kBAAgB,CAAA;UAN5B;WAAS;MACR,SAAS;QACP,aAAa,QAAQ,QAAQ,EAAE,oBAAoB,kBAAiB,CAAE;;MAExE,SAAS,CAAC,YAAY;KACvB;;;;;ACHK,IAAO,aAAP,MAAO,WAAS;;;mCAAT,YAAS;AAAA;0EAAT,YAAS,WAAA,CAFR,YAAY,EAAA,CAAA;+EAHb;EACT,EAAE,SAAS,oBAAoB,UAAU,mBAAkB;GAC5D,SAAA,CAHS,eAAe,YAAY,QAAO,GAAI,gBAAgB,EAAA,CAAA;AAM5D,IAAO,YAAP;;sEAAO,WAAS,CAAA;UARrB;WAAS;MACR,cAAc,CAAC,YAAY;MAC3B,SAAS,CAAC,eAAe,YAAY,QAAO,GAAI,gBAAgB;MAChE,WAAW;QACT,EAAE,SAAS,oBAAoB,UAAU,mBAAkB;;MAE7D,WAAW,CAAC,YAAY;KACzB;;;;;ACZD,gBAAA,EAAyB,gBAAgB,SAAS,EAC/C,MAAM,SAAO,QAAQ,IAAI,GAAG,CAAC;",
+  "names": [],
+  "debugId": "232a6187-f825-59ae-b961-e061fadbb76d"
+}

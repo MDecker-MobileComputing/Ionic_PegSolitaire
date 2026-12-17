@@ -67,6 +67,15 @@
             },
             "ci": {
               "progress": false
+            },
+            "github-pages": {
+              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_PegSolitaire/",
+              "outputPath": {
+                "base": "docs",
+                "browser": ""
+              },
+               "sourceMap": true,
+               "optimization": false
             }
           },
           "defaultConfiguration": "production"
@@ -120,7 +129,8 @@
   "cli": {
     "schematicCollections": [
       "@ionic/angular-toolkit"
-    ]
+    ],
+    "analytics": "926556ad-5a2e-41e4-a2de-61042e90c805"
   },
   "schematics": {
     "@ionic/angular-toolkit:component": {
