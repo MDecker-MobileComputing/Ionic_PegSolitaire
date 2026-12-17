@@ -1,7 +1,7 @@
 {
   "version": 3,
   "sources": ["src/app/home/home.page.scss"],
-  "sourcesContent": ["#container {\n  text-align: center;\n\n  position: absolute;\n  left: 0;\n  right: 0;\n  top: 50%;\n  transform: translateY(-50%);\n}\n\n#container strong {\n  font-size: 20px;\n  line-height: 26px;\n}\n\n#container p {\n  font-size: 16px;\n  line-height: 22px;\n\n  color: #8c8c8c;\n\n  margin: 0;\n}\n\n#container a {\n  text-decoration: none;\n}\n\nion-grid {\n  max-width: 500px;\n}"],
-  "mappings": ";AAAA,CAAA;AACE,cAAA;AAEA,YAAA;AACA,QAAA;AACA,SAAA;AACA,OAAA;AACA,aAAA,WAAA;;AAGF,CAVA,UAUA;AACE,aAAA;AACA,eAAA;;AAGF,CAfA,UAeA;AACE,aAAA;AACA,eAAA;AAEA,SAAA;AAEA,UAAA;;AAGF,CAxBA,UAwBA;AACE,mBAAA;;AAGF;AACE,aAAA;;",
+  "sourcesContent": ["#container {\n  text-align: center;\n\n  position: absolute;\n  left: 0;\n  right: 0;\n  top: 50%;\n  transform: translateY(-50%);\n}\n\n#container strong {\n  font-size: 20px;\n  line-height: 26px;\n}\n\n#container p {\n  font-size: 16px;\n  line-height: 22px;\n\n  color: #8c8c8c;\n\n  margin: 0;\n}\n\n#container a {\n  text-decoration: none;\n}\n\n/* *** Eigene Regeln *** */\n\nion-grid {\n  max-width: 500px;\n  border   : 1px solid #e0e0e0;\n}\n\nion-text {\n  display   : block;\n  text-align: center;\n  margin-top: 1em;\n}"],
+  "mappings": ";AAAA,CAAA;AACE,cAAA;AAEA,YAAA;AACA,QAAA;AACA,SAAA;AACA,OAAA;AACA,aAAA,WAAA;;AAGF,CAVA,UAUA;AACE,aAAA;AACA,eAAA;;AAGF,CAfA,UAeA;AACE,aAAA;AACA,eAAA;AAEA,SAAA;AAEA,UAAA;;AAGF,CAxBA,UAwBA;AACE,mBAAA;;AAKF;AACE,aAAA;AACA,UAAA,IAAA,MAAA;;AAGF;AACE,WAAA;AACA,cAAA;AACA,cAAA;;",
   "names": []
 }

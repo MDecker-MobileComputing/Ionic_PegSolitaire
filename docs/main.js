@@ -76,7 +76,7 @@ var AppComponent = _AppComponent;
 var routes = [
   {
     path: "home",
-    loadChildren: () => import("./chunk-BNLTZEAM.js").then((m) => m.HomePageModule)
+    loadChildren: () => import("./chunk-E6F6IUPY.js").then((m) => m.HomePageModule)
   },
   {
     path: "",
